@@ -116,6 +116,4 @@ NODE_ENV=production npm start
 
 ---
 
-## License
 
-MIT — see [`LICENSE`](./LICENSE).
