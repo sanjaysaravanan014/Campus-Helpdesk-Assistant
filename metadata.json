@@ -1,0 +1,6 @@
+{
+  "name": "Northbridge Campus Desk",
+  "description": "Multi-agent campus helpdesk assistant for attendance, examinations, fees, and library policies with A2A specialist consultation, circular conflict detection, n8n workflow integration, and staff approval.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
